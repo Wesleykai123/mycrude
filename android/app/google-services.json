@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "730302082122",
+    "project_id": "crudeoperations-5c892",
+    "storage_bucket": "crudeoperations-5c892.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:730302082122:android:68c029cb21d6eb2e920ab3",
+        "android_client_info": {
+          "package_name": "com.example.mycrude"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgABeX7WAikiKnsgVmq1NZfQaqELgyZHo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
